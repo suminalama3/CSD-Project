@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tools | UK Brain Stem Stroke Support</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Risk Tools</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="info.html">Information</a>
+    <a href="tools.html">Tools</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" id="loginLink">Login</a>
+
+    <a href="dashboard.html" id="dashboardLink" style="display:none;">Dashboard</a>
+
+    <button id="logoutBtn" class="logout-btn" style="display:none;">Logout</button>
+  </nav>
+</header>
+
+<section class="tools-page">
+
+  <h2>Simple Risk Awareness Calculator</h2>
+
+  <label>Age:
+    <input type="number" id="age" placeholder="Enter your age">
+  </label>
+
+  <label>Gender:
+    <select id="gender">
+      <option value="">Please select…</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Another gender</option>
+      <option value="prefer_not">Prefer not to say</option>
+    </select>
+  </label>
+
+  <label>Do you smoke?
+    <select id="smoke">
+      <option value="">Please select…</option>
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+  </label>
+
+  <label>High blood pressure?
+    <select id="bp">
+      <option value="">Please select…</option>
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+  </label>
+
+  <label>Diabetes:
+    <select id="diabetes">
+      <option value="">Please select…</option>
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+  </label>
+
+  <label>Family history of stroke:
+    <select id="family">
+      <option value="">Please select…</option>
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+  </label>
+
+  <label>Weight category:
+    <select id="weight">
+      <option value="">Please select…</option>
+      <option value="normal">Normal</option>
+      <option value="overweight">Overweight</option>
+      <option value="obese">Obese</option>
+    </select>
+  </label>
+
+  <label>Stress level:
+    <select id="stress">
+      <option value="">Please select…</option>
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+  </label>
+
+  <label>Sleep quality:
+    <select id="sleep">
+      <option value="">Please select…</option>
+      <option value="good">Good</option>
+      <option value="poor">Poor</option>
+    </select>
+  </label>
+
+  <label>Physically active?
+    <select id="active">
+      <option value="">Please select…</option>
+      <option value="yes">Yes</option>
+      <option value="no">No</option>
+    </select>
+  </label>
+
+  <button id="calcBtn">Calculate</button>
+
+  <p id="riskResult"></p>
+
+  <div class="risk-progress">
+    <div id="riskBar"></div>
+  </div>
+
+</section>
+
+<section id="riskDetails" class="tools-page">
+
+  <div class="risk-badge" id="riskBadge"></div>
+
+  <div class="risk-box low" id="lowBox">
+    <h3>🟢 Low Risk Awareness</h3>
+    <p>You currently have fewer common stroke risk factors. This does <strong>not</strong> mean zero risk, but your indicators are generally positive. Keeping healthy habits now can protect you long‑term.</p>
+  </div>
+
+  <div class="risk-box moderate" id="moderateBox">
+    <h3>🟠 Moderate Risk Awareness</h3>
+    <p>You have several factors that may increase your risk over time. Small, steady lifestyle changes can make a big difference. You may benefit from monitoring your health more regularly.</p>
+  </div>
+
+  <div class="risk-box high" id="highBox">
+    <h3>🔴 Higher Risk Awareness</h3>
+    <p>You have multiple risk factors. This does <strong>not</strong> mean you will have a stroke, but it does mean you should take action. Speaking to a GP can help you understand your personal risk and next steps.</p>
+  </div>
+
+  <div class="next-steps" id="nextSteps">
+    <h3>What can I do next?</h3>
+    <ul id="nextStepsList"></ul>
+  </div>
+
+  <p id="nhsDisclaimer" style="display:none; margin-top:20px; font-size:0.9rem; color:#555;">
+    <strong>NHS Disclaimer:</strong> This tool is for awareness only and does not replace medical advice.
+  </p>
+
+</section>
+
+<script src="js/tools.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
+
+
+
+

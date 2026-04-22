@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Information | UK Brain Stem Stroke Support</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Brain Stem Stroke Information</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="info.html">Information</a>
+    <a href="tools.html">Tools</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" id="loginLink">Login</a>
+
+    <a href="dashboard.html" id="dashboardLink" style="display:none;">Dashboard</a>
+
+
+    <button id="logoutBtn" class="logout-btn" style="display:none;">Logout</button>
+  </nav>
+  
+
+
+</header>
+
+<section>
+
+  <h2 class="info-title">Click a topic to learn more</h2>
+
+  <div class="info-grid">
+
+    <!-- SYMPTOMS -->
+    <div class="info-wrapper">
+      <div class="info-card" data-target="#symptoms">
+        <img src="images/symptoms.jpg" alt="Symptoms">
+        <h3>Symptoms</h3>
+      </div>
+
+      <div id="symptoms" class="info-panel">
+        <p>Brain stem strokes can affect vital functions such as breathing, balance, and movement.</p>
+        <ul>
+          <li>Sudden dizziness or loss of balance</li>
+          <li>Difficulty walking or standing</li>
+          <li>Double vision</li>
+          <li>Slurred speech</li>
+          <li>Weakness or paralysis</li>
+          <li>Difficulty swallowing</li>
+          <li>Numbness</li>
+          <li>Breathing or heart rate problems</li>
+        </ul>
+        <p><strong>UK Emergency Advice:</strong> Call <strong>999</strong> immediately.</p>
+      </div>
+    </div>
+
+    <!-- CAUSES -->
+    <div class="info-wrapper">
+      <div class="info-card" data-target="#causes">
+        <img src="images/causes.jpg" alt="Causes">
+        <h3>Causes</h3>
+      </div>
+
+      <div id="causes" class="info-panel">
+        <p>Brain stem strokes are caused by blocked arteries or bleeding.</p>
+        <h4>Main Causes</h4>
+        <ul>
+          <li><strong>Ischaemic stroke</strong> – blocked artery</li>
+          <li><strong>Haemorrhagic stroke</strong> – burst blood vessel</li>
+        </ul>
+        <h4>UK Risk Factors</h4>
+        <ul>
+          <li>High blood pressure</li>
+          <li>Smoking</li>
+          <li>High cholesterol</li>
+          <li>Diabetes</li>
+          <li>Obesity</li>
+          <li>Family history</li>
+          <li>Atrial fibrillation</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RECOVERY -->
+    <div class="info-wrapper">
+      <div class="info-card" data-target="#recovery">
+        <img src="images/recovery.jpg" alt="Recovery">
+        <h3>Recovery & Rehabilitation</h3>
+      </div>
+
+      <div id="recovery" class="info-panel">
+        <p>Recovery varies depending on severity and treatment speed.</p>
+        <h4>Rehabilitation Steps</h4>
+        <ul>
+          <li>Physiotherapy</li>
+          <li>Speech and Language Therapy</li>
+          <li>Occupational Therapy</li>
+          <li>Psychological Support</li>
+        </ul>
+        <p><strong>NHS Note:</strong> Rehabilitation is usually free under the NHS.</p>
+      </div>
+    </div>
+
+    <!-- STATISTICS -->
+    <div class="info-wrapper">
+      <div class="info-card" data-target="#statistics-panel">
+        <img src="images/statistics.jpeg" alt="Statistics">
+        <h3>Statistics</h3>
+      </div>
+
+      <div id="statistics-panel" class="info-panel">
+        <h3>UK Brain Stem Stroke Statistics</h3>
+        <ul>
+          <li>Brain stem strokes account for <strong>5–10%</strong> of all strokes.</li>
+          <li>With <strong>100,000</strong> strokes yearly in the UK, around <strong>5,000–10,000</strong> are brain stem strokes.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/info.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | UK Brain Stem Stroke Support</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+<header>
+  <h1>Contact & Support</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="info.html">Information</a>
+    <a href="tools.html">Tools</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" id="loginLink">Login</a>
+
+    <a href="dashboard.html" id="dashboardLink" style="display:none;">Dashboard</a>
+
+
+    <button id="logoutBtn" class="logout-btn" style="display:none;">Logout</button>
+  </nav>
+</header>
+
+<section>
+  <h2>Contact Form</h2>
+  <p><strong>If symptoms are severe, call 999 immediately.</strong></p>
+
+  <form id="contactForm" novalidate>
+    <label for="name">Name</label>
+    <input id="name" type="text" aria-required="true">
+
+    <label for="email">Email</label>
+    <input id="email" type="email" aria-required="true">
+
+    <label for="age">Age</label>
+    <input id="age" type="number" aria-required="true">
+
+    <label for="symptoms">Symptoms experienced</label>
+    <input id="symptoms" type="text">
+
+    <label for="when">When did symptoms start?</label>
+    <input id="when" type="datetime-local">
+
+    <label for="message">Message</label>
+    <textarea id="message" rows="4" aria-required="true"></textarea>
+
+    <button type="submit">Submit</button>
+    <p id="formError" class="error" aria-live="polite"></p>
+  </form>
+</section>
+
+<section>
+  <h2>Submitted Queries</h2>
+  <div id="submissions"></div>
+</section>
+
+<script src="js/contact.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
